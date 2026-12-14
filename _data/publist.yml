@@ -1,3 +1,43 @@
+- title: "Structure-Preserving Thermal-to-RGB Reconstruction for Fall Monitoring"
+  type: journal
+  image: dummy.jpg
+  description: ""
+  authors: "Sánchez-Girón Coca, C.; Duque-Domingo, J.; Gómez-García-Bermejo, J.; Zalama, E."
+  link:
+    url: "https://doi.org/10.1109/JSEN.2026.3760638"
+    display: "(2026) IEEE Sensors Journal"
+  highlight: 0
+
+- title: "A modular image-to-translation framework for Egyptian hieroglyphic images"
+  type: journal
+  image: dummy.jpg
+  description: ""
+  authors: "Fuentes-Ferrer, R.; Duque-Domingo, J.; Herrera, P. J."
+  link:
+    url: "https://doi.org/10.1016/j.asoc.2026.116549"
+    display: "(2026) Applied Soft Computing"
+  highlight: 0
+
+- title: "Foundation Model-Driven Imitation Learning for Robots Without Manual Object Specification"
+  type: congress
+  image: dummy.jpg
+  description: ""
+  authors: "Duque-Domingo, J.; Zalama, E.; Gómez-García-Bermejo, J."
+  link:
+    url: "https://doi.org/10.1109/RO-MAN72286.2026.11714924"
+    display: "(2026) 35th IEEE International Conference on Robot and Human Interactive Communication (RO-MAN 2026, Kitakyushu, Japan) – Proceedings"
+  highlight: 0
+
+- title: "Referential Ambiguity in Robot Task Planning over VLM-Generated Affordance Graphs"
+  type: congress
+  image: dummy.jpg
+  description: ""
+  authors: "Rauso, G.; Caccavale, R.; Duque-Domingo, J.; Finzi, A."
+  link:
+    url: ""
+    display: "(2026) 13th Italian Workshop on Artificial Intelligence and Robotics in conjunction with the 24th International Conference of the Italian Association for Artificial Intelligence (AI*IA 2026). Perugia (Italy) – Proceedings (publication pending)"
+  highlight: 0
+
 - title: "Intuitive bimanual teleoperation in mixed reality with assisted grasp autonomy"
   type: journal
   image: TeleoperationKinova.jpeg
@@ -298,8 +338,8 @@
   description: ""
   authors: "Duque-Domingo, J.; Caccavale, R.; Finzi, A.; Zalama, E.; Gómez-García-Bermejo, J."
   link:
-    url: ""
-    display: "(2024) 11th Italian Workshop on Artificial Intelligence and Robotics (AI*IA 2024 Workshop) – Proceedings (en vía de publicación)"
+    url: "https://ceur-ws.org/Vol-3956/short5.pdf"
+    display: "(2024) 11th Italian Workshop on Artificial Intelligence and Robotics (AI*IA 2024 Workshop) – Proceedings"
   highlight: 0
 
 - title: "Continuous Rapid Learning by Human Imitation using Audio Prompts and One-Shot Learning"
