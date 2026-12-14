@@ -38,10 +38,14 @@ Follow our TikTok channel: <a href="https://www.tiktok.com/@roboticavisionuva?_r
         <li data-target="#carousel" data-slide-to="4"></li>
         <li data-target="#carousel" data-slide-to="5"></li>
         <li data-target="#carousel" data-slide-to="6"></li>
+        <li data-target="#carousel" data-slide-to="7"></li>        
     </ol>
 
     <!-- Items -->
     <div class="carousel-inner" markdown="0">
+        <div class="item active">
+            <img src="{{ site.url }}{{ site.baseurl }}/images/slider7001400/grupo1.jpg" alt="Slide 0" />
+        </div>    
         <div class="item active">
             <img src="{{ site.url }}{{ site.baseurl }}/images/slider7001400/grupo.JPG" alt="Slide 1" />
         </div>
