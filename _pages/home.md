@@ -46,7 +46,7 @@ Follow our TikTok channel: <a href="https://www.tiktok.com/@roboticavisionuva?_r
         <div class="item active">
             <img src="{{ site.url }}{{ site.baseurl }}/images/slider7001400/grupo1.jpg" alt="Slide 0" />
         </div>    
-        <div class="item active">
+        <div class="item">
             <img src="{{ site.url }}{{ site.baseurl }}/images/slider7001400/grupo.JPG" alt="Slide 1" />
         </div>
         <div class="item">
