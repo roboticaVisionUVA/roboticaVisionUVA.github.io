@@ -12,7 +12,7 @@
   photo: Jaime.JPG
   info: Full Professor
   email: ''
-  number_educ: 3
+  number_educ: 4
   education1: <a href="https://www.eii.uva.es/Jaime.Gomez.GB/">Website</a>
   education2: <a href="https://orcid.org/0000-0003-4763-5356">Link to ORCID</a>
   education3: <a href="https://scholar.google.com/citations?user=BYttcFYAAAAJ&hl=en">Link to Google Scholar</a>
@@ -65,13 +65,6 @@
   education3: <a href="https://www.researchgate.net/profile/Celia-Coca">Link to ResearchGate</a>
   education4: <a href="https://www.linkedin.com/in/celiasanchez-gironcoca/">Link to LinkedIn</a>
 
-- name: Álvaro Zamorano Casasola
-  photo: alvaroZ.JPG
-  info: Research Associate
-  email: ''
-  number_educ: 1
-  education1: <a href="https://portaldelaciencia.uva.es/investigadores/1377450/detalle">Website</a>
-
 - name: Raúl Gómez Ramos
   photo: raulGomez.JPG
   info: External researcher
@@ -85,3 +78,24 @@
   email: ''
   number_educ: 1
   education1: <a href="https://www.linkedin.com/in/giuseppe-rauso-715aa4154">Website</a>
+
+- name: José María Llamas Fernández
+  photo: joseLLamas.jpg
+  info: External researcher (Consolidated Research Unit #255)
+  email: ''
+  number_educ: 1
+  education1: <a href="https://www.linkedin.com/in/jos%C3%A9-m%C2%AA-llamas-fern%C3%A1ndez-30a8009/">Link to LinkedIn</a>
+
+- name: Pedro Marín Lerones
+  photo: pedroMartin.jpg
+  info: External researcher (Consolidated Research Unit #255)
+  email: ''
+  number_educ: 1
+  education1: <a href="https://www.linkedin.com/in/pedro-mart%C3%ADn-lerones-04626584/">Link to LinkedIn</a>
+
+- name: Roberto Medina Aparicio
+  photo: robertoMedina.jpg
+  info: External researcher (Consolidated Research Unit #255)
+  email: ''
+  number_educ: 1
+  education1: <a href="https://www.linkedin.com/in/roberto-medina-aparicio-74a9a433/">Link to LinkedIn</a>
